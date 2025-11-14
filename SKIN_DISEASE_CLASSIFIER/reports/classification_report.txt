@@ -1,0 +1,120 @@
+SKIN DISEASE CLASSIFICATION REPORT
+==================================================
+
+📊 CLASSIFICATION REPORT
+============================================================
+✅ Model loaded successfully!
+📁 Loading test data...
+✅ Metadata loaded successfully!
+Total images: 10015
+
+Disease distribution:
+dx
+nv       6705
+mel      1113
+bkl      1099
+bcc       514
+akiec     327
+vasc      142
+df        115
+Name: count, dtype: int64
+✅ Loaded 800 test images
+🧠 Generating predictions...
+
+🎯 OVERALL PERFORMANCE
+----------------------------------------
+📈 Accuracy: 81.38%
+🧪 Test Samples: 800
+🎯 Classes: 7
+
+============================================================
+1. DETAILED CLASSIFICATION REPORT
+============================================================
+              precision    recall  f1-score   support
+
+       akiec      0.750     0.310     0.439        29
+         bcc      0.815     0.595     0.688        37
+         bkl      0.578     0.684     0.626        98
+          df      0.667     0.154     0.250        13
+         mel      0.884     0.418     0.567        91
+          nv      0.856     0.963     0.906       518
+        vasc      0.875     1.000     0.933        14
+
+    accuracy                          0.814       800
+   macro avg      0.775     0.589     0.630       800
+weighted avg      0.817     0.814     0.796       800
+
+
+============================================================
+2. METRICS TABLE
+============================================================
+
+Class-wise Performance Metrics:
+-------------------------------------------------------------------------------------
+Class    Precision  Recall     F1-Score   Accuracy   Support   
+-------------------------------------------------------------------------------------
+akiec    0.750      0.310      0.439      0.310      29        
+bcc      0.815      0.595      0.688      0.595      37        
+bkl      0.578      0.684      0.626      0.684      98        
+df       0.667      0.154      0.250      0.154      13        
+mel      0.884      0.418      0.567      0.418      91        
+nv       0.856      0.963      0.906      0.963      518       
+vasc     0.875      1.000      0.933      1.000      14        
+-------------------------------------------------------------------------------------
+WEIGHTED 0.817      0.814      0.796      0.814      800       
+MACRO    0.775      0.589      0.630      -          -         
+
+============================================================
+3. CONFIDENCE ANALYSIS
+============================================================
+
+Confidence Statistics:
+----------------------------------------
+Average Confidence: 0.801
+Median Confidence:  0.868
+Std Deviation:      0.204
+Min Confidence:     0.267
+Max Confidence:     1.000
+
+Confidence Distribution:
+----------------------------------------
+≥ 0.3:  99.6% of predictions
+≥ 0.5:  87.5% of predictions
+≥ 0.7:  70.1% of predictions
+≥ 0.8:  57.9% of predictions
+≥ 0.9:  44.9% of predictions
+
+High Confidence Analysis (≥70%):
+High confidence predictions: 561/800 (70.1%)
+
+============================================================
+4. CLASS DISTRIBUTION
+============================================================
+
+Class Distribution in Test Set:
+---------------------------------------------
+Class    Count    Percentage  
+---------------------------------------------
+akiec    29       3.6         %
+bcc      37       4.6         %
+bkl      98       12.2        %
+df       13       1.6         %
+mel      91       11.4        %
+nv       518      64.8        %
+vasc     14       1.8         %
+Total    800      100.0       %
+
+============================================================
+5. PERFORMANCE SUMMARY
+============================================================
+
+📋 PERFORMANCE SUMMARY
+-----------------------------------
+🎯 Overall Accuracy:    81.38%
+📊 Weighted Precision:  0.817
+📊 Weighted Recall:     0.814
+📊 Weighted F1-Score:   0.796
+💪 Average Confidence:  80.11%
+🧪 Test Samples:       800
+🎯 Classes:            7
+📈 Performance Rating:  EXCELLENT 🏆
